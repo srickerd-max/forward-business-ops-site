@@ -169,10 +169,6 @@
           </div>
         </sc-for>
       </div>
-      <div style="margin-top: 45px; background: #fff; border: 1px solid #eaeef8; border-radius: 22px; padding: 26px 30px; display: flex; gap: 22px; align-items: center; flex-wrap: wrap">
-        <span style="background: #e8eeff; color: #2b59ff; font-weight: 600; font-size: 14px; padding: 8px 16px; border-radius: 999px; white-space: nowrap;">Lighter lift</span>
-        <p style="margin: 0; font-size: 16px; line-height: 1.7; flex: 1 1 100%; min-width: 0;">Not ready to hand off a full project? I also offer standalone <strong style="color: #0d1330;">Project Readiness Reviews</strong> and <strong style="color: #0d1330;">Post-Launch Check-Ins</strong> for a lighter-lift way to get an experienced PM's eyes on the work.</p>
-      </div>
     </div>
   </section>
 
@@ -190,7 +186,9 @@
           </article>
         </sc-for>
       </div>
-      <p style="margin: 34px 0 0; font-size: 17px; text-align: center;">Have a project that doesn't fit neatly into a category above? <a href="mailto:sarah@forwardbusinessops.com" style="font-weight: 500;">I'd still love to hear about it.</a></p>
+      <div style="margin: 34px 0 0; text-align: center;">
+        <a href="assets/forward-business-ops-services-list.pdf" target="_blank" rel="noopener" style="display: inline-block; white-space: nowrap; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 700; font-size: 16px; text-decoration: none; color: #fff; background: #2b59ff; padding: 16px 30px; border-radius: 999px; box-shadow: 0 12px 28px rgba(43,89,255,0.26);" style-hover="background: #1f47d8;">See Sample Project Ideas</a>
+      </div>
     </div>
   </section>
 
@@ -320,14 +318,12 @@ class Component extends DCLogic {
     ].map(([no, title, body]) => ({ no, title, body }));
 
     const services = [
-      ["01", "Product & Feature Launches", "Coordinating the cross-functional work, managing the timeline, and running UAT so launch day doesn't depend on you personally holding it together."],
-      ["02", "Team Mergers & Restructures", "Updating org charts and combining teams or roles with a phased rollout plan and real stakeholder buy-in, managed start to finish."],
-      ["03", "Process & Workflow Redesign", "Replacing ad-hoc habits with documented systems your team follows, without you having to build and enforce them yourself."],
-      ["04", "Tool & Technology Implementations", "Getting new software (CRMs, project management, reporting tools, etc.) selected, configured, and adopted, with vendor coordination handled for you."],
-      ["05", "Change Rollouts & New Initiatives", "Rolling out new policies, structures, or strategies with real training and follow-through, rather than a simple announcement nobody executes on."],
-      ["06", "Marketing & Event Campaigns", "Scoping, running, and closing out marketing and event campaigns end-to-end, from initial planning through to post-mortem reporting."],
-      ["07", "Capacity & Performance Analysis", "Getting a clear, data-backed read on where your team's time is actually going so you can make stronger hiring and resourcing decisions."],
-      ["08", "Strategic Planning & Prioritization", "Turning your goals into project plans your team can execute against – with someone tracking whether it's actually happening."]
+      ["01", "Strategic Planning & Change Leadership", "Quarterly and annual planning, a single prioritized view of competing initiatives, and readiness reviews that test capacity before you commit to change."],
+      ["02", "Workflow & Performance Optimization", "Map current workflows, fix bottlenecks and handoffs, configure your project tools, and use utilization data to put your team's capacity where it matters."],
+      ["03", "Operations Design & Deployment", "Stand up the operating systems your team runs on: SOPs, meeting cadences, ownership maps, vendor selection, contractor onboarding, and continuity plans."],
+      ["04", "Business Systems Implementation", "Assess your tech stack, define requirements, select vendors, coordinate migrations, and train your team, from first audit through post-launch check-ins."],
+      ["05", "Employee & Team Development", "Handbooks, org charts, role-based onboarding, leadership programs, and retention work, plus team changes and restructures rolled out in thoughtful phases."],
+      ["06", "Marketing & Event Campaigns", "Customer profiles and brand guidance, campaign execution and SEO, thought-leadership research, website launches, and webinars and conferences from planning through post-mortem."]
     ].map(([no, title, body]) => ({ no, title, body }));
 
     const cases = [
